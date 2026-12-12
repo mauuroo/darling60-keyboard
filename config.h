@@ -4,3 +4,4 @@
 
 #define DYNAMIC_KEYMAP_LAYER_COUNT 8
 #define RP2040_FLASH_GENERIC_03H
+#define TAP_CODE_DELAY 5 // test LT() issue
